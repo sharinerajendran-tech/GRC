@@ -1,4 +1,4 @@
-# Project 02: Justifying a Statement of Applicability in ISO 27001
+# Project 01: Justifying a Statement of Applicability in ISO 27001
 
 ## Overview
 
